@@ -90,7 +90,7 @@
 
 ## ⚡ Fun Fact
 
- * ***I enjoy building intelligent systems** that solve real-world problems***.
+ * ***I enjoy building intelligent systems that solve real-world problems***.
  * ***love combining AI with web apps to create impactful solutions***.
  * ***I am passionate about creating interactive dashboards that transform complex data into meaningful insights***.
 
