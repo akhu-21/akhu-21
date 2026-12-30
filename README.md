@@ -1,6 +1,6 @@
  <h1 align="center">👋 Hi, I'm Akhil Kumar</h1>
  
- <h3 align="center">🚀 Aspiring AI/ML Engineer | Data Science Enthusiast | Full-Stack Developer </h3>
+ <h3 align="center">🚀 Aspiring AI/ML Engineer | Data Science Enthusiast | Data Analyst </h3>
 
 ---
 
@@ -18,7 +18,6 @@
 
 * Python 
 * SQL 
-* C++ 
 * Django 
 
 
@@ -41,7 +40,8 @@
 * Git
 *  GitHub 
 *  VS Code 
-* Jupyter 
+* Jupyter
+* power BI
 
 ----
 
