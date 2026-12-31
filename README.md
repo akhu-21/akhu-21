@@ -18,7 +18,6 @@
 
 * Python 
 * SQL 
-* Django 
 
 
 ### 📊 Data Science & ML
